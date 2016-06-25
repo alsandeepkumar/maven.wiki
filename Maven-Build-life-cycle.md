@@ -9,3 +9,7 @@ http://www.tutorialspoint.com/maven/maven_build_life_cycle.htm
 
 ## Default life cycle
 ![](https://github.com/alsandeepkumar/maven/blob/develop/maven-build-life-cycle/maven-default-lifecycle/screenshots/maven-compile.PNG)
+
+***
+## Site life cycle
+![](https://github.com/alsandeepkumar/maven/blob/develop/maven-build-life-cycle/maven-site-lifecycle/screenshots/maven-site.PNG)
