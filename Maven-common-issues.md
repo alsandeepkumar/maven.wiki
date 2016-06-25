@@ -33,3 +33,7 @@ What a mess. I don't remeber where I found this but I had to add the following t
         </plugins>
     </pluginManagement>
 There were a number of other issues with the m2Eclipse plug-in that simply didn't work with Spring Data. In the end I disabled m2Eclipse in favor of the Apache Eclipse plug-in.
+
+
+# Eclipse - plugin execution not covered by lifecycle configuration
+![](http://i.stack.imgur.com/8ixNW.png)
